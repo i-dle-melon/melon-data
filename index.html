@@ -30,6 +30,11 @@ h1{margin:0;font-size:clamp(2.1rem,6vw,4.1rem);line-height:1.1;letter-spacing:-.
 footer{margin-top:1.5rem;padding-top:1rem;border-top:1px solid #42364f;color:#c9bdd8;font-size:.79rem;line-height:1.65}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.card{min-height:88px}}
 @media(prefers-reduced-motion:reduce){.card{transition:none}}
+.tools{border-top:1px solid #514260;margin-top:2.25rem;padding-top:1.55rem}
+.tools h2{font-size:clamp(1.35rem,3vw,1.8rem);margin:0;line-height:1.2}
+.tools-intro{margin:.5rem 0 .9rem;color:#d3c9df;font-size:.88rem;line-height:1.6}
+.tool-card{min-height:85px;grid-template-columns:3rem minmax(0,1fr) 1.85rem}
+.tool-icon{width:3rem;height:3rem}
 </style>
 </head>
 <body><main>
@@ -70,6 +75,24 @@ footer{margin-top:1.5rem;padding-top:1rem;border-top:1px solid #42364f;color:#c9
 <span class="info"><span class="name" lang="ko">퇴사할게여 (Narr. 기안84)</span><span class="sub" lang="en">I’m gonna TOESA</span><span class="link">查看音源數據</span></span>
 <span class="arrow" aria-hidden="true">↗</span>
 </a></li></ul>
+<section class="tools" aria-labelledby="voting-tools">
+<h2 id="voting-tools">投票工具</h2>
+<p class="tools-intro">這裡是投票教學與換票入口，和上方的歌曲數據分開。</p>
+<ul class="grid" aria-label="投票工具連結">
+<li style="--accent:#e2c8ff">
+<a class="card tool-card" href="https://i-dle-melon.github.io/vote/" target="_blank" rel="noopener noreferrer" aria-label="i-dle 存票投票教學網（另開分頁）">
+<span class="cover tool-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14m0-14C9 4 6 4 3 5v14c3-1 6-1 9 2 3-3 6-3 9-2V5c-3-1-6-1-9 2Z"/></svg></span>
+<span class="info"><span class="name">i-dle 存票投票教學網</span><span class="sub">存票與投票操作指南</span></span>
+<span class="arrow" aria-hidden="true">↗</span>
+</a></li>
+<li style="--accent:#cce69f">
+<a class="card tool-card" href="https://voteproof.i-dle-melon.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="VoteProof 投票換票網（另開分頁）">
+<span class="cover tool-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h13m0 0-3-3m3 3-3 3M17 17H4m0 0 3-3m-3 3 3 3"/></svg></span>
+<span class="info"><span class="name">VoteProof 投票換票網</span><span class="sub">投票證明與換票平台</span></span>
+<span class="arrow" aria-hidden="true">↗</span>
+</a></li>
+</ul>
+</section>
 <footer>各歌曲的數據與更新方式沿用原頁面。連結將在新分頁開啟。</footer>
 </main>
 <script>
