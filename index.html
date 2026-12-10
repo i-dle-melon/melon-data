@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#171323">
-<meta name="description" content="從同一個入口開啟 i-dle 各首歌曲的音源數據儀表板。">
-<title>i-dle 音源數據總覽</title>
+<meta name="description" content="i-dle-melon西瓜攤：歌曲音源數據、投票工具與第三代手燈控制入口。">
+<title>i-dle-melon西瓜攤</title>
 <style>
 *{box-sizing:border-box}
 :root{background:#171323;color:#faf7ff;font-family:system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif}
 body{margin:0;min-height:100vh;background:radial-gradient(ellipse 36rem 26rem at 85% 0%,#382653 0%,transparent 80%),#171323}
 main{width:min(58rem,100% - 2rem);margin:auto;padding:clamp(2.5rem,8vw,5rem) 0 2.5rem}
 .tag{margin:0 0 .9rem;color:#e3c7ff;letter-spacing:.19em;font-weight:750;font-size:.75rem}
-h1{margin:0;font-size:clamp(2.1rem,6vw,4.1rem);line-height:1.1;letter-spacing:-.035em}
+h1{margin:0;font-size:clamp(2.1rem,6vw,4.1rem);line-height:1.1;letter-spacing:-.035em;overflow-wrap:anywhere}
 .intro{margin:.9rem 0 2.1rem;color:#d3c9df;font-size:.96rem;line-height:1.65}
 .grid{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}
 .grid li{min-width:0}
@@ -40,7 +40,10 @@ footer{margin-top:1.5rem;padding-top:1rem;border-top:1px solid #42364f;color:#c9
 </style>
 </head>
 <body><main>
-<header><p class="tag">I-DLE · DIGITAL CHARTS</p><h1>音源數據總覽</h1><p class="intro">六首歌曲、同一個入口。選一首歌，開啟原本的音源數據儀表板。</p></header>
+<header><p class="tag">I-DLE · FAN HUB</p><h1>i-dle-melon西瓜攤</h1><p class="intro">音源數據、投票工具與手燈控制的入口。</p></header>
+<section class="tools" aria-labelledby="music-data">
+<h2 id="music-data">音源數據總覽</h2>
+<p class="tools-intro">選一首歌，開啟原本的音源數據儀表板。</p>
 <ul class="grid" aria-label="歌曲數據頁"><li style="--accent:#f5d8ab">
 <a class="card" href="https://i-dle-melon.github.io/fate/" target="_blank" rel="noopener noreferrer" aria-label="fate 音源數據（另開分頁）">
 <span class="cover" aria-hidden="true"><span>♫</span><img src="https://i-dle-melon.github.io/fate/fate.png" alt="" width="160" height="160" decoding="async"></span>
@@ -77,6 +80,7 @@ footer{margin-top:1.5rem;padding-top:1rem;border-top:1px solid #42364f;color:#c9
 <span class="info"><span class="name" lang="ko">퇴사할게여 (Narr. 기안84)</span><span class="sub" lang="en">I’m gonna TOESA</span><span class="link">查看音源數據</span></span>
 <span class="arrow" aria-hidden="true">↗</span>
 </a></li></ul>
+</section>
 <section class="tools" aria-labelledby="voting-tools">
 <h2 id="voting-tools">投票工具</h2>
 <p class="tools-intro">這裡是投票教學與換票入口，和上方的歌曲數據分開。</p>
